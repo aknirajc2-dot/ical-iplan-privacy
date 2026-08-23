@@ -30,7 +30,7 @@
 
   <h1>Privacy Policy</h1>
   <p class="sub"><strong>i-Calculate i-Plan My-Finance</strong> (package <code>com.akn.i_financecalculator</code>)<br>
-     Last updated: 17 August 2026</p>
+     Last updated: 23 August 2026</p>
 
   <div class="lead">
     <strong>The short version:</strong> everything you calculate or save — loan amounts, investments,
@@ -38,8 +38,10 @@
     never uploaded to us or anyone else. What we do send to our servers is only what is needed to deliver
     notifications and in-app messages: your <strong>mobile number</strong> (used once to create your secure
     ID, then discarded — we never store it), that secure ID, a device identifier and notification token,
-    your device/OS details, and which app screens you open. We never sell your data, we show no ads, and
-    we use no advertising or analytics trackers.
+    your device/OS details, and which app screens you open. Fun Zone games can also be played with a friend
+    beside you over Bluetooth, where only the moves of the game pass directly between the two phones and
+    nothing reaches us. We never sell your data, we show no ads, and we use no advertising or analytics
+    trackers.
   </div>
 
   <h2>1. Who we are</h2>
@@ -93,12 +95,16 @@
         word you type is sent to our server to generate a joke. No personal or financial data is sent, and
         the word is not stored.</li>
   </ul>
+  <p>Playing a game with a friend nearby over Bluetooth involves <strong>no third party at all</strong> —
+     the two phones talk directly to each other. See section 7.</p>
 
   <h2>5. What we do NOT do</h2>
   <ul>
     <li>No advertising, and no advertising or analytics tracking SDKs.</li>
     <li>We do not sell or rent your data to anyone.</li>
     <li>We do not access your contacts, photos, precise location, call logs, or SMS.</li>
+    <li>We do not use Bluetooth to determine your location, and we do not scan for or collect the
+        devices around you.</li>
     <li>Your calculator inputs and saved scenarios are never transmitted to us.</li>
   </ul>
 
@@ -108,31 +114,71 @@
     <tr><td>Internet</td><td>Live currency rates, notifications/messages, and the optional online joke.</td></tr>
     <tr><td>Post notifications</td><td>To show you notifications (you can decline or turn this off in Settings).</td></tr>
     <tr><td>Use biometric / fingerprint</td><td>Optional unlock instead of your PIN. Biometrics are handled by Android and never leave your device.</td></tr>
+    <tr><td>Bluetooth (connect, scan, advertise)</td><td>Requested only at the moment you choose to play a Fun
+        Zone game with a friend nearby, and used only to connect the two phones. We do not use Bluetooth to
+        determine your location. See section 7.</td></tr>
   </table>
 
-  <h2>7. Data retention and deletion</h2>
+  <h2>7. Playing games with a friend nearby (Bluetooth)</h2>
+  <p>The Fun Zone games <strong>Ludo</strong>, <strong>Snake &amp; Ladder</strong> and
+     <strong>Ekaadhikar</strong> can be played against a friend on another phone in the same room,
+     using Bluetooth. This feature is entirely optional — the games are fully playable on their own,
+     and nothing below happens unless you choose "Friend nearby" from the game's menu.</p>
+  <p>When you use it:</p>
+  <ul>
+    <li><strong>The two phones talk directly to each other.</strong> No internet connection is used or
+        required — the feature works in flight mode with only Bluetooth switched on. Nothing is sent to
+        our servers, and nothing is sent to any third party.</li>
+    <li><strong>Only the moves of the game are exchanged.</strong> That means numbers: the dice value,
+        which piece was moved, which square was bought or built on, and when a turn ends. Nothing else
+        from your phone is transmitted.</li>
+    <li><strong>No names, messages or personal information are exchanged.</strong> Each phone identifies
+        itself to the other only as "Player 1" or "Player 2". There is no chat, no free text of any kind,
+        and no way to send anything to the other player except a move in the game.</li>
+    <li><strong>Nothing is stored.</strong> The moves exist only for the length of the game. When the
+        game ends or you leave the screen, the connection is closed and nothing is kept.</li>
+  </ul>
+
+  <h3>Bluetooth permissions</h3>
+  <p>To connect the two phones, Android asks for Bluetooth permissions the first time you start a
+     nearby game. We ask for these only at that moment, and only for this purpose.</p>
+  <ul>
+    <li><strong>We do not use Bluetooth to determine your location.</strong> Our Bluetooth scanning
+        permission carries Android's <code>neverForLocation</code> flag, which tells the operating
+        system it must not be used to derive location, and prevents it from doing so.</li>
+    <li><strong>We do not scan for or collect nearby devices.</strong> The app only lists phones you
+        have already paired yourself in Android's own Bluetooth settings, so you can pick which one to
+        play with. That list is shown on your screen and never leaves your phone.</li>
+    <li>Playing with a friend nearby is offered only on Android 12 and later. On older versions Android
+        ties Bluetooth to the location permission, which we are not willing to ask for in order to play
+        a board game — so on those phones the games remain single-device only.</li>
+  </ul>
+
+  <h2>8. Data retention and deletion</h2>
   <ul>
     <li><strong>On your device:</strong> uninstalling the app deletes all locally stored data immediately.</li>
     <li><strong>Your mobile number:</strong> not retained at all. It is used to create your secure ID and
         discarded within the same request — there is no copy of it on our servers to delete.</li>
+    <li><strong>Game moves sent over Bluetooth:</strong> not retained by anyone. They exist only for the
+        duration of the game and are never written to storage on either phone.</li>
     <li><strong>On our servers:</strong> device/notification records age out automatically. To have your
         device record deleted sooner, email us at the address in section 1 and we will remove it.</li>
   </ul>
 
-  <h2>8. Children's privacy</h2>
+  <h2>9. Children's privacy</h2>
   <p>This app is intended for a general audience and is not directed at children under 13. We do not
      knowingly collect personal information from children.</p>
 
-  <h2>9. Security</h2>
+  <h2>10. Security</h2>
   <p>Data on your device is stored in the app's private storage. Data sent to our servers travels over
      encrypted HTTPS connections.</p>
 
-  <h2>10. Changes to this policy</h2>
+  <h2>11. Changes to this policy</h2>
   <p>If we change this policy, we will update the "Last updated" date above and, where appropriate, notify
      you in the app.</p>
 
-  <h2>11. Contact</h2>
-  <p>For any question, or to <strong>request deletion of the data we hold about you</strong> (see section 7), contact us at <strong>admin.icalculate@gmail.com</strong>. We will action deletion requests within 30 days.</p>
+  <h2>12. Contact</h2>
+  <p>For any question, or to <strong>request deletion of the data we hold about you</strong> (see section 8), contact us at <strong>admin.icalculate@gmail.com</strong>. We will action deletion requests within 30 days.</p>
 
   <footer>
     © 2026 Ishee Niraj. All rights reserved. i-Calculate i-Plan My-Finance.
@@ -141,5 +187,4 @@
 </body>
 </html>
 
-
-<!-- redeploy trigger: retry after failed Pages deployment, 2026-08-18 -->
+<!-- redeploy trigger: bluetooth multiplayer section added, 2026-08-23 -->
